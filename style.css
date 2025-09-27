@@ -1,0 +1,33 @@
+ .twilight {
+    font-size: 120px;
+    color:aliceblue
+ }
+ .our{
+    font-size: 100px;
+    color: aliceblue
+    
+ }
+ #second {
+    text-decoration: double;
+    text-align: center;
+ }
+ .sq{
+    width: 650px;
+    height:150px;
+   
+
+ }
+ body {
+    background-image: url("https://as2.ftcdn.net/v2/jpg/02/34/24/81/1000_F_234248109_oOkVWF7CU8fQS77qJ91PMvrv49aEmtsR.jpg");
+    background-size: 2000px;
+    background-repeat:no-repeat;
+ }
+ .playlist {
+    font-size: 150px;
+    color: aliceblue;
+ }
+ .music{
+    font-size: 70px;
+    color:aliceblue
+
+ }
